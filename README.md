@@ -1,6 +1,6 @@
 # Atividades de Python da faculdade
 
-Exercícios do curso de Análise e Desenvolvimento de Sistemas, em notebooks que abrem no Google Colab.
+Exercícios do curso de Análise e Desenvolvimento de Sistemas da Anhanguera, em notebooks que abrem no Google Colab.
 
 | Tema | Arquivo |
 |---|---|
